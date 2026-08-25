@@ -1,8 +1,8 @@
-# MARKETRIPPLE
+# Stochastic Modelling of Financial Derivatives
 
 ### Financial Networks, Market Dynamics & Quantitative Risk Analysis
 
-MARKETRIPPLE is a quantitative research project investigating the **structure, dynamics, and collective behavior of financial markets** using advanced statistical methods, network analysis, and Python.
+Stochastic Modelling of Financial Derivatives is a quantitative research project investigating the **structure, dynamics, and collective behavior of financial markets** using advanced statistical methods, network analysis, and Python.
 
 The project studies financial markets through multiple perspectives, including **network topology, volatility propagation, collective stock-price behavior, and multifractal market dynamics**.
 
@@ -10,7 +10,7 @@ The project studies financial markets through multiple perspectives, including *
 
 ## Research Focus
 
-MARKETRIPPLE explores four interconnected research directions:
+Stochastic Modelling of Financial Derivatives explores four interconnected research directions:
 
 | # | Research Area | Core Focus |
 |---|---|---|
@@ -85,7 +85,7 @@ The analysis highlights differences in the **multifractal properties and long-ra
 
 # Analytical Themes
 
-MARKETRIPPLE brings together several quantitative perspectives for studying complex financial systems:
+Stochastic Modelling of Financial Derivatives brings together several quantitative perspectives for studying complex financial systems:
 
 ### Network Analysis
 Analyzing relationships between financial assets to understand **market structure and connectivity**.
@@ -119,7 +119,7 @@ The project applies advanced quantitative and statistical approaches including:
 
 # Research Perspective
 
-The central objective of MARKETRIPPLE is to understand financial markets as **complex interconnected systems rather than collections of independent assets**.
+The central objective of Stochastic Modelling of Financial Derivatives is to understand financial markets as **complex interconnected systems rather than collections of independent assets**.
 
 By combining network structure, statistical correlations, volatility propagation, and multifractal analysis, the project examines how **individual asset behavior can translate into collective market dynamics**.
 
@@ -128,7 +128,7 @@ By combining network structure, statistical correlations, volatility propagation
 # Project Structure
 
 ```text
-MARKETRIPPLE/
+Stochastic Modelling of Financial Derivatives/
 │
 ├── Financial Networks
 │   └── Network topology and structural analysis
